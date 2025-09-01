@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CALCULATOR</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="row justify-center">
+        <div class="column-4">
+            <div class="calculator">
+                <div class="row justify-center h-100 items-center">
+                    <div class="bg">
+                            <div class="calculator-screen" >
+                                <p id="result-section" style="text-align: right;font-size: 18px;color: white;"></p>
+                                <div id="display"></div>
+                            </div>
+                            <div class="calculator-keys">
+                                <button type="button" class="operators"><span style="color: yellow;" onclick="clearInputs()">C</span></button>
+                                <button type="button" class="operators"><span style="color: yellow;" onclick="appendOperator('%')">%</span></button>
+                                <button type="button" onclick="deleteValue()" class="operators"><span style="color: yellow;">DEL</span></button>
+                                <button type="button" style="background-color: yellow; width: 49px; height: 50px;"><span style="color: white;" onclick="calculateResult()">=</span></button>
+                            </div>
+                            <div class="calculator-keys cal-btn">    
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('7')">7</button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('8')">8</button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('9')">9</button>
+                                <button type="button" onclick="appendOperator('+')" class="operators"><span style="color: yellow;">+</span></button>
+                            </div>
+                            <div class="calculator-keys cal-btn">
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('4')">4</button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('5')">5</button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('6')">6</button>
+                                <button type="button" class="operators"><span style="color: yellow;" onclick="appendOperator('-')">-</span></button>
+                            </div> 
+                            <div class="calculator-keys cal-btn">
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('1')">1</button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('2')">2</button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('3')">3</button>
+                                <button type="button" class="operators"><span style="color: yellow;" onclick="appendOperator('*')">×</span></button>
+                            </div>
+                            <div class="calculator-keys cal-btn">
+                                <button type="button" class="operators"><span style="color: yellow;">()</span></button>
+                                <button type="button" class="operators" style="color: white;" onclick="appendNumber('0')">0</button>
+                                <button type="button" class="operators"><span style="color: yellow;" onclick="appendNumber('.')">.</span></button>
+                                <button type="button" class="operators"><span style="color: yellow;" onclick="appendOperator('/')">÷</span></button>
+                            </div>
+                            <div class="footer"><span style="color: yellow; margin-left: auto; margin-right: auto;">POCKET CALCULATOR</span></div>         
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+  </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
